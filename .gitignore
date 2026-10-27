@@ -1,6 +1,4 @@
 # Environment variables
-.env
-.env.*
 
 # Keep the example configuration
 !.env.example
@@ -18,4 +16,9 @@ __pycache__/
 htmlcov/
 
 # Environment-specific files
-.vscode/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
